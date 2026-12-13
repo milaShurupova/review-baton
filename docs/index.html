@@ -373,7 +373,7 @@ timeout --version</pre></div>
   <div>
    <h3 id="need">What you need</h3>
    <ul class="req">
-    <li><b>Models.</b> The first lines of <code>run-reviewers.sh</code> name our models: <code>claude-fable-5-2</code>, <code>claude-sonnet-5-5</code>, <code>gpt-6.2-sol</code>, <code>gpt-6.2-astra</code>. If you do not have access to them, change them before the first run.</li>
+    <li><b>Models.</b> The first lines of <code>run-reviewers.sh</code> name our models: <code>claude-fable-5-2</code>, <code>claude-sonnet-5-5</code>, <code>gpt-6.2-sol</code>, <code>gpt-6.3-astra</code>. If you do not have access to them, change them before the first run.</li>
     <li><b>Without Codex.</b> In <code>run-reviewers.sh</code>, change all four branches that call <code>run_codex</code> to <code>run_claude</code>: <code>sol</code>, <code>sol-delta</code>, <code>codex</code>, <code>codex-delta</code>. Then put Claude models into <code>SOL_MODEL</code> and <code>CODEX_MODEL</code>.</li>
     <li><b>bash 4+</b>, <code>git</code>, <code>diff</code>, <code>timeout</code>. On Windows: Git Bash. On macOS: <code>brew install bash coreutils</code>, and add the <code>gnubin</code> folder from coreutils to your <code>PATH</code>. If you do not, the command is called <code>gtimeout</code>.</li>
     <li><b>Tests.</b> Claude and Sonnet run tests only if the test commands are allowed in the project settings (<code>.claude/settings.local.json</code>).</li>

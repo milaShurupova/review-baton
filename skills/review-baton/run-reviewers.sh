@@ -10,7 +10,7 @@ set -u
 export REVIEW_BATON_CHILD=1
 
 # Reviewer settings: change the models and efforts to the ones you have.
-CODEX_MODEL="gpt-6.2-astra"
+CODEX_MODEL="gpt-6.3-astra"
 CODEX_EFFORT="high"
 CLAUDE_MODEL="claude-fable-5-2"
 CLAUDE_EFFORT="high"
