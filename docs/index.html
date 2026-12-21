@@ -275,7 +275,7 @@ footer .links a{color:var(--gi);font-weight:600}
  <p class="sub">Claude, Sol and Astra answer the same four questions. They find different things because they are different models. Sonnet has its own role.</p>
  <div class="revs">
   <div class="rev"><div class="top"><span class="dot">1</span><div><h3>Claude</h3><div class="m">Claude Fable 5.2</div></div></div><q>Does the fix solve the problem? Does it break anything? Is there anything extra? Can it be simpler?</q><span class="m">In the first code round, it also runs a set of specialist reviewers.</span><span class="when">First, and after every FIX</span></div>
-  <div class="rev"><div class="top"><span class="dot">2</span><div><h3>Sonnet</h3><div class="m">Claude Sonnet 5.5</div></div></div><q>Imagine that it broke two weeks later. What broke, and why?</q><span class="m">For code, the role is “break me”: real data that makes the fix fail; a test that would still pass without the fix.</span><span class="when">Once per run</span></div>
+  <div class="rev"><div class="top"><span class="dot">2</span><div><h3>Sonnet</h3><div class="m">Claude Sonnet 5.6</div></div></div><q>Imagine that it broke two weeks later. What broke, and why?</q><span class="m">For code, the role is “break me”: real data that makes the fix fail; a test that would still pass without the fix.</span><span class="when">Once per run</span></div>
   <div class="rev"><div class="top"><span class="dot">3</span><div><h3>Sol</h3><div class="m">a cheap Codex model</div></div></div><q>The same four questions as Claude.</q><span class="m">A cheap preview of Astra: it finds what Astra would find, while it still costs little.</span><span class="when">Plans only</span></div>
   <div class="rev"><div class="top"><span class="dot">4</span><div><h3>Astra</h3><div class="m">the main Codex model</div></div></div><q>The same four questions as Claude.</q><span class="m">It has the smallest usage limit, so it goes last and gets a version that is already clean.</span><span class="when">Last; its PASS is the end</span></div>
  </div>
@@ -373,7 +373,7 @@ timeout --version</pre></div>
   <div>
    <h3 id="need">What you need</h3>
    <ul class="req">
-    <li><b>Models.</b> The first lines of <code>run-reviewers.sh</code> name our models: <code>claude-fable-5-2</code>, <code>claude-sonnet-5-5</code>, <code>gpt-6.2-sol</code>, <code>gpt-6.3-astra</code>. If you do not have access to them, change them before the first run.</li>
+    <li><b>Models.</b> The first lines of <code>run-reviewers.sh</code> name our models: <code>claude-fable-5-2</code>, <code>claude-sonnet-5-6</code>, <code>gpt-6.2-sol</code>, <code>gpt-6.3-astra</code>. If you do not have access to them, change them before the first run.</li>
     <li><b>Without Codex.</b> In <code>run-reviewers.sh</code>, change all four branches that call <code>run_codex</code> to <code>run_claude</code>: <code>sol</code>, <code>sol-delta</code>, <code>codex</code>, <code>codex-delta</code>. Then put Claude models into <code>SOL_MODEL</code> and <code>CODEX_MODEL</code>.</li>
     <li><b>bash 4+</b>, <code>git</code>, <code>diff</code>, <code>timeout</code>. On Windows: Git Bash. On macOS: <code>brew install bash coreutils</code>, and add the <code>gnubin</code> folder from coreutils to your <code>PATH</code>. If you do not, the command is called <code>gtimeout</code>.</li>
     <li><b>Tests.</b> Claude and Sonnet run tests only if the test commands are allowed in the project settings (<code>.claude/settings.local.json</code>).</li>

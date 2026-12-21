@@ -106,7 +106,7 @@ flowchart TD
 | Reviewer | Model (default) | What it looks for |
 |---|---|---|
 | **Claude** | `claude-fable-5-2` | Does the fix solve the problem? Regressions? Too complex? Can it be simpler? For a PR it also runs `pr-review-toolkit`. |
-| **Sonnet** | `claude-sonnet-5-5` | A different view. Plan: a pre-mortem ("it broke in two weeks — why?") and missed places. PR: tries to break it, and checks that the tests would fail without the fix. Runs once per run. |
+| **Sonnet** | `claude-sonnet-5-6` | A different view. Plan: a pre-mortem ("it broke in two weeks — why?") and missed places. PR: tries to break it, and checks that the tests would fail without the fix. Runs once per run. |
 | **Sol** | `gpt-6.2-sol` (Codex) | Cheap preview of Astra. Same questions as Astra. Plan only. |
 | **Astra** | `gpt-6.3-astra` (Codex) | The strongest and most expensive. Always last. |
 
